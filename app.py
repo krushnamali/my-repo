@@ -4,7 +4,7 @@ import os
 
 app = Flask(__name__)
 
-DB_HOST = os.environ.get("DB_HOST", "10.0.2.10")     # set to your DB private IP
+DB_HOST = os.environ.get("DB_HOST", "10.0.2.179")     # set to your DB private IP
 DB_USER = os.environ.get("DB_USER", "webuser")
 DB_PASS = os.environ.get("DB_PASS", "StrongPassword123!")
 DB_NAME = os.environ.get("DB_NAME", "myappdb")
